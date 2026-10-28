@@ -1,3 +1,6 @@
+// Full Name: Yiğit Arda Kıdıman
+// Question: Q4 - Time Converter
+
 using System;
 
 namespace Q4_TimeConverter

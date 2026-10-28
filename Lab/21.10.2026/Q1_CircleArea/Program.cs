@@ -1,3 +1,6 @@
+// Full Name: Yiğit Arda Kıdıman
+// Question: Q1 - Calculate Circle Area
+
 using System;
 
 namespace Q1_CircleArea

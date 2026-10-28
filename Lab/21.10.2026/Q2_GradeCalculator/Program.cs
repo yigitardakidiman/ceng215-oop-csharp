@@ -1,3 +1,6 @@
+// Full Name: Yiğit Arda Kıdıman
+// Question: Q2 - Math Course Grade Calculator
+
 using System;
 
 namespace Q2_GradeCalculator
