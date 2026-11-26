@@ -19,6 +19,7 @@ This repository contains the source code for in-class lecture exercises, lab ses
 | [28.10.2026 (Lab Week 2)](./Lab/28.10.2026/) | 7 console applications: discount (Q1), temperature (Q2), calculator (Q3), even sum (Q4), sum to zero (Q5), validation (Q6), star triangle (Q7). | C# / .NET 10.0 (Console) | Completed ✅ |
 | [04.11.2026 (Lab Week 3)](./Lab/04.11.2026/) | 4 console applications: exam summary (Q1), pattern design (Q2), sort 3 numbers (Q3), hollow rectangle (Q4). | C# / .NET 10.0 (Console) | Completed ✅ |
 | [11.11.2026 (Lab Week 4)](./Lab/11.11.2026/) | 3 console applications: separate even and odd numbers (Q1), daily expense tracker (Q2), match students with courses (Q3). | C# / .NET 10.0 (Console) | Completed ✅ |
+| [25.11.2026 (Lab Week 5)](./Lab/25.11.2026/) | 6 console applications on C# methods: welcome message (Q1), print even numbers (Q2), read valid grade (Q3), rectangle calculator (Q4), count digits (Q5), student grade analysis (Q6). | C# / .NET 10.0 (Console) | Completed ✅ |
 
 ### 📚 Lecture / Lesson
 | Folder / Project | Description | Technology / Language | Status |
@@ -71,16 +72,27 @@ CENG_215_Codes/
 │   │   ├── Q4_HollowRectangle/      # Hollow rectangle pattern
 │   │   ├── Lab_04_11_2026.slnx      # Solution file
 │   │   └── README.md                # Lab Week 3 documentation
-│   └── 11.11.2026/                  # Lab Week 4: 3 console projects (Q1-Q3)
-│       ├── Q1.cs                    # Standalone file for Q1
-│       ├── Q2.cs                    # Standalone file for Q2
-│       ├── Q3.cs                    # Standalone file for Q3
-│       ├── Q1_SeparateEvenOdd/      # Separate even and odd numbers
-│       ├── Q2_DailyExpenseTracker/  # Daily expense tracker
-│       ├── Q3_MatchStudentsCourses/ # Match students with courses
+│   ├── 11.11.2026/                  # Lab Week 4: 3 console projects (Q1-Q3)
+│   │   ├── Q1.cs                    # Standalone file for Q1
+│   │   ├── Q2.cs                    # Standalone file for Q2
+│   │   ├── Q3.cs                    # Standalone file for Q3
+│   │   ├── Q1_SeparateEvenOdd/      # Separate even and odd numbers
+│   │   ├── Q2_DailyExpenseTracker/  # Daily expense tracker
+│   │   ├── Q3_MatchStudentsCourses/ # Match students with courses
+│   │   ├── Outputs.pdf              # Execution screenshots PDF (English)
+│   │   ├── Lab_11_11_2026.slnx      # Solution file
+│   │   └── README.md                # Lab Week 4 documentation
+│   └── 25.11.2026/                  # Lab Week 5: 6 console projects (Q1-Q6)
+│       ├── Q1.cs - Q6.cs            # Standalone files for Q1-Q6
+│       ├── Q1_WelcomeMessage/       # Welcome message (Type 1 method)
+│       ├── Q2_PrintEvenNumbers/     # Print even numbers (Type 2 method)
+│       ├── Q3_ReadValidGrade/       # Read a valid grade (Type 3 method)
+│       ├── Q4_RectangleCalculator/  # Rectangle calculator (Type 4 methods)
+│       ├── Q5_CountDigits/          # Count digits of a positive integer
+│       ├── Q6_StudentGradeAnalysis/ # Average and pass count for grade array
 │       ├── Outputs.pdf              # Execution screenshots PDF (English)
-│       ├── Lab_11_11_2026.slnx      # Solution file
-│       └── README.md                # Lab Week 4 documentation
+│       ├── Lab_25_11_2026.slnx      # Solution file
+│       └── README.md                # Lab Week 5 documentation
 │
 ├── Lesson/                          # In-class lecture examples & exercises
 │   ├── NumberChecker/               # Positive, negative, or zero checker
