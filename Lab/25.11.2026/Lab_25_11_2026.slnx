@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="Q1_WelcomeMessage/Q1_WelcomeMessage.csproj" />
+  <Project Path="Q2_PrintEvenNumbers/Q2_PrintEvenNumbers.csproj" />
+  <Project Path="Q3_ReadValidGrade/Q3_ReadValidGrade.csproj" />
+  <Project Path="Q4_RectangleCalculator/Q4_RectangleCalculator.csproj" />
+  <Project Path="Q5_CountDigits/Q5_CountDigits.csproj" />
+  <Project Path="Q6_StudentGradeAnalysis/Q6_StudentGradeAnalysis.csproj" />
+</Solution>
