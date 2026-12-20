@@ -1,5 +1,7 @@
 # CENG 215 Course Codes & Assignments 🎓💻
 
+**English** · [Türkçe](README.tr.md)
+
 This repository contains the source code for in-class lecture exercises, lab sessions, and homework assignments prepared for the **CENG 215** course.
 
 ---
