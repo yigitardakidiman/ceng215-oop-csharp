@@ -33,7 +33,7 @@ Bu repo, **CENG 215** dersi için hazırlanan ders içi örneklerin, laboratuvar
 ## 📂 Klasör Yapısı
 
 ```text
-CENG_215_Codes/
+ceng215-oop-csharp/
 │
 ├── Homework/                        # Ödevler
 │   ├── hw1/                         # Ödev 1: GradeCalculator (WinForms)
@@ -101,6 +101,8 @@ CENG_215_Codes/
 │   │   ├── NumberChecker.csproj     # Proje dosyası
 │   │   ├── Program.cs               # Konsol kaynak kodu
 │   │   └── README.md                # Proje dokümantasyonu
+│   ├── codes/
+│   │   └── example.cs               # Tek dosyalık örnek
 │   └── README.md                    # Lesson klasörünün genel açıklaması
 │
 ├── .gitignore                       # Build çıktılarını ve geçici dosyaları hariç tutar
@@ -137,4 +139,4 @@ dotnet run
 
 - **Geliştirici:** Yiğit Arda Kıdıman
 - **GitHub:** [@yigitardakidiman](https://github.com/yigitardakidiman)
-- **Repo:** [CENG215_codes](https://github.com/yigitardakidiman/CENG215_codes)
+- **Repo:** [ceng215-oop-csharp](https://github.com/yigitardakidiman/ceng215-oop-csharp)

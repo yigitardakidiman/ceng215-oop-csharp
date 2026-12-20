@@ -33,7 +33,7 @@ This repository contains the source code for in-class lecture exercises, lab ses
 ## 📂 Directory Structure
 
 ```text
-CENG_215_Codes/
+ceng215-oop-csharp/
 │
 ├── Homework/                        # Homework assignments
 │   ├── hw1/                         # Homework 1: GradeCalculator (WinForms)
@@ -101,6 +101,8 @@ CENG_215_Codes/
 │   │   ├── NumberChecker.csproj     # Project file
 │   │   ├── Program.cs               # Console source code
 │   │   └── README.md                # Project documentation
+│   ├── codes/
+│   │   └── example.cs               # Standalone example file
 │   └── README.md                    # Lesson directory overview
 │
 ├── .gitignore                       # Excludes build output and temporary files
@@ -137,4 +139,4 @@ dotnet run
 
 - **Developer:** Yiğit Arda Kıdıman
 - **GitHub:** [@yigitardakidiman](https://github.com/yigitardakidiman)
-- **Repo:** [CENG215_codes](https://github.com/yigitardakidiman/CENG215_codes)
+- **Repo:** [ceng215-oop-csharp](https://github.com/yigitardakidiman/ceng215-oop-csharp)
