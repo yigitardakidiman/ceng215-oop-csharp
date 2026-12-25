@@ -17,11 +17,11 @@ This folder contains the 3 C# console applications assigned in the CENG 215 lab 
 ## 📦 LMS Submission Package
 
 In accordance with the lab assignment guidelines:
-* **Folder:** `StudentID_YigitArdaKidiman_Week4/`
+* **Folder:** `StudentID_YigitArdaKidiman_Week4/` (local only, not stored in this repository)
   * Contains the 3 standalone source files: `Q1.cs`, `Q2.cs`, `Q3.cs`
   * Contains [Outputs.pdf](./Outputs.pdf) compiled in English from high-resolution screenshots.
   * Contains `img/` folder with source execution captures (`Q1.png`, `Q2.png`, `Q3.png`).
-* **ZIP Archive:** [StudentID_YigitArdaKidiman_Week4.zip](./StudentID_YigitArdaKidiman_Week4.zip) (Ready for direct LMS upload, contains `Q1.cs`, `Q2.cs`, `Q3.cs`, and `Outputs.pdf`).
+* **ZIP Archive:** `StudentID_YigitArdaKidiman_Week4.zip` (submitted to the LMS, not stored in this repository; contains `Q1.cs`, `Q2.cs`, `Q3.cs`, and `Outputs.pdf`).
 
 ---
 
@@ -41,23 +41,12 @@ In accordance with the lab assignment guidelines:
 ├── Q3_MatchStudentsCourses/
 │   ├── Program.cs
 │   └── Q3_MatchStudentsCourses.csproj
-├── StudentID_YigitArdaKidiman_Week4/
-│   ├── Q1.cs
-│   ├── Q2.cs
-│   ├── Q3.cs
-│   ├── Outputs.pdf
-│   └── img/
-│       ├── Q1.png
-│       ├── Q2.png
-│       └── Q3.png
-├── StudentID_YigitArdaKidiman_Week4.zip
 ├── Outputs.pdf
 ├── Lab_11_11_2026.slnx
 └── README.md
 ```
 │       ├── Q2.png
 │       └── Q3.png
-├── StudentID_YigitArdaKidiman_Week7.zip
 ├── Outputs.pdf
 ├── Lab_11_11_2026.slnx
 └── README.md

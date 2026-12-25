@@ -1,6 +1,6 @@
 # Lab - 25.11.2026 (CENG 215 Lab Week 5) 🧪
 
-This folder contains the 6 C# console applications assigned in the CENG 215 lab session on **25.11.2026** (Lab Week 5 / Course Week 9: *Methods (Functions) in C#*). Each question is implemented as an independent .NET 10.0 console project grouped under a single solution (`Lab_25_11_2026.slnx`), alongside standalone `.cs` files ready for LMS submission.
+This folder contains the 6 C# console applications assigned in the CENG 215 lab session on **25.11.2026** (Lab Week 5 / Course Week 9: *Methods (Functions) in C#*). Each question is implemented as an independent .NET 10.0 console project grouped under a single solution (`Lab_25_11_2026.slnx`).
 
 ---
 
@@ -8,23 +8,23 @@ This folder contains the 6 C# console applications assigned in the CENG 215 lab 
 
 | Question | Project / File | Method Type | Description |
 | :---: | :--- | :--- | :--- |
-| **Q1** | [Q1_WelcomeMessage](./Q1_WelcomeMessage/Program.cs) / [Q1.cs](./Q1.cs) | Type 1 (`void`, no params) | Defines `ShowWelcome()`, reads the user's name inside the method, and displays a personalized welcome message. |
-| **Q2** | [Q2_PrintEvenNumbers](./Q2_PrintEvenNumbers/Program.cs) / [Q2.cs](./Q2.cs) | Type 2 (`void`, with params) | Reads a positive integer $N$ in `Main()` and calls `PrintEvenNumbers(int n)` to print all even numbers from $2$ to $N$. |
-| **Q3** | [Q3_ReadValidGrade](./Q3_ReadValidGrade/Program.cs) / [Q3.cs](./Q3.cs) | Type 3 (returns `int`, no params) | Defines `ReadGrade()` using a `while` loop to validate an integer grade between `0` and `100` inclusive, returning it to `Main()`. |
-| **Q4** | [Q4_RectangleCalculator](./Q4_RectangleCalculator/Program.cs) / [Q4.cs](./Q4.cs) | Type 4 (returns `double`, with params) | Validates positive rectangle dimensions and calls `CalculateArea(double width, double height)` and `CalculatePerimeter(double width, double height)`. |
-| **Q5** | [Q5_CountDigits](./Q5_CountDigits/Program.cs) / [Q5.cs](./Q5.cs) | Type 4 (returns `int`, with params) | Defines `CountDigits(int number)` that repeatedly divides a positive integer by `10` in a `while` loop to count and return its digits. |
-| **Q6** | [Q6_StudentGradeAnalysis](./Q6_StudentGradeAnalysis/Program.cs) / [Q6.cs](./Q6.cs) | Type 4 (array parameter) | Analyzes `{ 75, 40, 90, 60, 85 }` using `CalculateAverage(int[] grades)` and `CountPassed(int[] grades)` with `foreach` loops. |
+| **Q1** | [Q1_WelcomeMessage](./Q1_WelcomeMessage/Program.cs) | Type 1 (`void`, no params) | Defines `ShowWelcome()`, reads the user's name inside the method, and displays a personalized welcome message. |
+| **Q2** | [Q2_PrintEvenNumbers](./Q2_PrintEvenNumbers/Program.cs) | Type 2 (`void`, with params) | Reads a positive integer $N$ in `Main()` and calls `PrintEvenNumbers(int n)` to print all even numbers from $2$ to $N$. |
+| **Q3** | [Q3_ReadValidGrade](./Q3_ReadValidGrade/Program.cs) | Type 3 (returns `int`, no params) | Defines `ReadGrade()` using a `while` loop to validate an integer grade between `0` and `100` inclusive, returning it to `Main()`. |
+| **Q4** | [Q4_RectangleCalculator](./Q4_RectangleCalculator/Program.cs) | Type 4 (returns `double`, with params) | Validates positive rectangle dimensions and calls `CalculateArea(double width, double height)` and `CalculatePerimeter(double width, double height)`. |
+| **Q5** | [Q5_CountDigits](./Q5_CountDigits/Program.cs) | Type 4 (returns `int`, with params) | Defines `CountDigits(int number)` that repeatedly divides a positive integer by `10` in a `while` loop to count and return its digits. |
+| **Q6** | [Q6_StudentGradeAnalysis](./Q6_StudentGradeAnalysis/Program.cs) | Type 4 (array parameter) | Analyzes `{ 75, 40, 90, 60, 85 }` using `CalculateAverage(int[] grades)` and `CountPassed(int[] grades)` with `foreach` loops. |
 
 ---
 
 ## 📦 LMS Submission Package
 
 In accordance with the lab assignment guidelines:
-* **Folder:** `StudentID_YigitArdaKidiman_Week5/`
+* **Folder:** `StudentID_YigitArdaKidiman_Week5/` (local only, not stored in this repository)
   * Contains the 6 standalone source files: `Q1.cs`, `Q2.cs`, `Q3.cs`, `Q4.cs`, `Q5.cs`, `Q6.cs`
   * Contains [Outputs.pdf](./Outputs.pdf) compiled in English from high-resolution execution screenshots.
   * Contains `img/` folder with source execution captures (`q1.png`–`q6.png`).
-* **ZIP Archive:** [StudentID_YigitArdaKidiman_Week5.zip](./StudentID_YigitArdaKidiman_Week5.zip) (Ready for direct LMS upload, contains `Q1.cs`–`Q6.cs` and `Outputs.pdf`).
+* **ZIP Archive:** `StudentID_YigitArdaKidiman_Week5.zip` (submitted to the LMS, not stored in this repository; contains `Q1.cs`–`Q6.cs` and `Outputs.pdf`).
 
 ---
 
@@ -32,12 +32,6 @@ In accordance with the lab assignment guidelines:
 
 ```text
 25.11.2026/
-├── Q1.cs
-├── Q2.cs
-├── Q3.cs
-├── Q4.cs
-├── Q5.cs
-├── Q6.cs
 ├── Q1_WelcomeMessage/
 │   ├── Program.cs
 │   └── Q1_WelcomeMessage.csproj
@@ -56,22 +50,6 @@ In accordance with the lab assignment guidelines:
 ├── Q6_StudentGradeAnalysis/
 │   ├── Program.cs
 │   └── Q6_StudentGradeAnalysis.csproj
-├── StudentID_YigitArdaKidiman_Week5/
-│   ├── Q1.cs
-│   ├── Q2.cs
-│   ├── Q3.cs
-│   ├── Q4.cs
-│   ├── Q5.cs
-│   ├── Q6.cs
-│   ├── Outputs.pdf
-│   └── img/
-│       ├── q1.png
-│       ├── q2.png
-│       ├── q3.png
-│       ├── q4.png
-│       ├── q5.png
-│       └── q6.png
-├── StudentID_YigitArdaKidiman_Week5.zip
 ├── Outputs.pdf
 ├── Lab_25_11_2026.slnx
 └── README.md

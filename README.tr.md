@@ -85,7 +85,6 @@ ceng215-oop-csharp/
 │   │   ├── Lab_11_11_2026.slnx      # Solution dosyası
 │   │   └── README.md                # Lab 4. Hafta dokümantasyonu
 │   └── 25.11.2026/                  # Lab 5. Hafta: 6 konsol projesi (Q1-Q6)
-│       ├── Q1.cs - Q6.cs            # Q1-Q6 için tek dosyalık çözümler
 │       ├── Q1_WelcomeMessage/       # Karşılama mesajı (Tip 1 metot)
 │       ├── Q2_PrintEvenNumbers/     # Çift sayıları yazdırma (Tip 2 metot)
 │       ├── Q3_ReadValidGrade/       # Geçerli not okuma (Tip 3 metot)

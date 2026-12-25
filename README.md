@@ -85,7 +85,6 @@ ceng215-oop-csharp/
 │   │   ├── Lab_11_11_2026.slnx      # Solution file
 │   │   └── README.md                # Lab Week 4 documentation
 │   └── 25.11.2026/                  # Lab Week 5: 6 console projects (Q1-Q6)
-│       ├── Q1.cs - Q6.cs            # Standalone files for Q1-Q6
 │       ├── Q1_WelcomeMessage/       # Welcome message (Type 1 method)
 │       ├── Q2_PrintEvenNumbers/     # Print even numbers (Type 2 method)
 │       ├── Q3_ReadValidGrade/       # Read a valid grade (Type 3 method)
